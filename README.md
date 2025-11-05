@@ -24,3 +24,4 @@ O site exibe manchetes, categorias e permite atualizar as notícias de forma int
 ---
 
 Link do site criado:
+https://projeto-noticiario.vercel.app/
